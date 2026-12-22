@@ -54,7 +54,7 @@ Before Columbia, I spent 2+ years as a **Manager, Risk Analytics & Decision Scie
 
 | Role | Organization | Period | Key Impact |
 | :--- | :--- | :--- | :--- |
-| **Graduate Research Assistant** | Columbia University *(Prof. Hongseok Namkoong)* | Aug 2026 – Present | Benchmarking uncertainty quantification across 3 tabular foundation models|
+| **Graduate Research Assistant** | Columbia University *(Prof. Hongseok Namkoong)* | Aug 2026 – Present | Benchmarking uncertainty quantification across 3 tabular foundation models.|
 | **Manager, ML Engineering** | InCred Finance | Jul 2024 – Aug 2026 | Behavioral scorecards across **300K+** records (**11× → 32×** risk separation, **+25%** disbursal) · LightGBM underwriting (**400K+** customers, **+10%** approval, **+30 bps** yield) · Migrated Pandas → Databricks SQL (**1.5 days → 15 min**) · Forged-PDF detection (**15K/mo**, catching **1 in 3** missed fraud cases). |
 | **AI Trainee Intern** | Fulcrum Digital | Aug 2023 – Jun 2024 | Multimodal RAG for **Ryze.ai** (**10K+** files, `FastAPI` + `pgvector` + HNSW) · Vision Transformer prototype (**95–96%** chart, **90%** OCR accuracy) · `LangChain` / `AutoGen` NL2SQL workflows for **1,000+** users. |
 
