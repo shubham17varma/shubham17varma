@@ -62,6 +62,8 @@ Before Columbia, I spent 2+ years as a **Manager, Risk Analytics & Decision Scie
 
 ### 🚀 Featured Projects
 
+> **Note: Most of my production ML, enterprise, and active research work lives in private/organization repositories—happy to walk through architecture and code during conversations.**
+
 <table>
   <tr>
     <td width="50%" valign="top">
